@@ -1,0 +1,1 @@
+import{t as e}from"./use-tab-context.z5SQtnrK.js";import{t}from"./jsx-runtime.C2aMnSBe.js";var n=t(),r=({tabID:t,children:r})=>{let{activeTabID:i}=e();return(0,n.jsx)(`div`,{className:i===t?`block`:`hidden`,children:r})};export{r as TabContent};
